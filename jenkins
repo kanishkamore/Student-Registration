@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('Git-Pull') {
             steps {
-               git branch: 'devops', url: 'https://github.com/Shashank5052/Student-Registration.git'
+               git branch: 'devops', url: 'https://github.com/kanishkamore/Student-Registration.git'
                 
             }
         }
